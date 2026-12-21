@@ -1653,3 +1653,25 @@ footer {
     transform: translateY(0);
   }
 }
+
+.lightbox-close {
+    position: static;
+    transform: none;
+    order: 2;
+}
+
+.lightbox-arrow.previous {
+    order: 1;
+}
+
+.lightbox-arrow.next {
+    order: 3;
+}
+
+.lightbox-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
