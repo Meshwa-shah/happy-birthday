@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#062d25">
+
+    <title>Happy Birthday!</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- FLOATING PARTICLES -->
+    <div class="particle-layer" id="particleLayer"></div>
+
+    <div class="celebration-layer" id="celebrationLayer"></div>
+
+    <!-- GIFT INTRODUCTION -->
+    <div class="gift-intro" id="giftIntro">
+
+        <div class="intro-content">
+
+            <p class="eyebrow">A LITTLE MAGIC IS WAITING</p>
+
+            <h1>Something Special<br>For You</h1>
+
+            <p class="intro-message">
+                A little surprise, made with lots of love.
+            </p>
+
+            <div class="gift-box" id="giftBox">
+                <div class="gift-lid">
+                    <div class="gift-bow"></div>
+                </div>
+
+                <div class="gift-body">
+                    <div class="gift-ribbon"></div>
+                </div>
+            </div>
+
+            <button class="main-button" id="openGift">
+                Open Your Gift ✨
+            </button>
+
+            <p class="intro-hint">Made with love, just for you ♥</p>
+
+        </div>
+
+    </div>
+
+
+    <header>
+        <a href="#" class="logo">little <span>✦</span> moments</a>
+
+        <button id="musicButton" class="music-button">
+            ♫ Play Music
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <p class="eyebrow">A DAY MADE JUST FOR YOU</p>
+
+            <h1>
+                Happy Birthday,<br>
+                <span id="birthdayName">Charmi</span><span class="gold">!</span>
+            </h1>
+
+            <p id="heroMessage" class="hero-message">
+                A little corner of the universe, made to celebrate you.
+            </p>
+
+            <a href="#her-world" class="main-button">
+                Open Your Surprise ↓
+            </a>
+
+            <div class="floating-star star-one">✦</div>
+            <div class="floating-star star-two">✧</div>
+
+        </section>
+
+
+        <!-- HER SOLO PHOTOS -->
+        <section class="gallery-section" id="her-world">
+
+            <div class="section-heading">
+                <p class="eyebrow">CHAPTER ONE</p>
+                <h2>Your Little World</h2>
+                <p>A collection of moments that make you special.</p>
+            </div>
+
+            <div class="photo-grid" id="soloGallery">
+                <!-- JavaScript adds photos here -->
+            </div>
+
+        </section>
+
+
+        <!-- TOGETHER PHOTOS -->
+        <section class="together-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">CHAPTER TWO</p>
+                <h2>Our Beautiful Memories</h2>
+                <p>Little snapshots of the moments we've shared.</p>
+            </div>
+
+            <div class="photo-grid" id="togetherGallery">
+                <!-- JavaScript adds photos here -->
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL LETTER -->
+        <section class="letter-section">
+
+            <div class="letter-card">
+
+                <p class="eyebrow">A NOTE FROM ME TO YOU</p>
+
+                <h2>A Little Something<br>From The Heart</h2>
+
+                <p id="birthdayLetter" class="letter-text"></p>
+
+                <div class="signature">
+                    With lots of love <span>♥</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAKE A WISH -->
+
+        <!-- BIRTHDAY CAKE SECTION -->
+
+        <section class="cake-section">
+
+            <p class="eyebrow">A LITTLE BIRTHDAY TRADITION</p>
+
+            <h2>Make A Wish, Birthday Girl!</h2>
+
+            <p class="cake-description">
+                Close your eyes, make a wish and let the magic happen.
+            </p>
+
+            <div class="cake-container">
+
+                <div class="cake">
+
+                    <!-- Candles -->
+                    <div class="candles">
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                        <div class="candle">
+                            <div class="flame"></div>
+                        </div>
+
+                    </div>
+
+                    <!-- Cake layers -->
+                    <div class="cake-top"></div>
+
+                    <div class="cake-middle">
+                        <div class="icing"></div>
+                    </div>
+
+                    <div class="cake-bottom"></div>
+
+                    <div class="cake-plate"></div>
+
+                </div>
+
+            </div>
+
+            <button id="blowCandles" class="main-button">
+                Blow Out The Candles ✨
+            </button>
+
+            <div id="cakeMessage" class="cake-message">
+
+                <h3>Make A Wish! 💚</h3>
+
+                <p>
+                    May your life always be filled with
+                    happiness, love and endless magic.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECRET MESSAGE SECTION -->
+
+        <section class="secret-section">
+
+            <p class="eyebrow">ONE LAST LITTLE SURPRISE</p>
+
+            <h2>There's Something<br>I've Been Meaning To Say...</h2>
+
+            <p class="secret-description">
+                A little message, hidden just for you.
+            </p>
+
+            <button class="envelope-button" id="envelopeButton" aria-label="Open your secret message">
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-inside">
+                        <span>♥</span>
+                        <p>A little note for you</p>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-heart">♥</div>
+
+                </div>
+
+            </button>
+
+            <p class="envelope-hint">Tap the envelope to open it ✨</p>
+
+            <div class="secret-message" id="secretMessage">
+
+                <p class="eyebrow">JUST BETWEEN US</p>
+
+                <h3>A Little Secret...</h3>
+
+                <p id="secretText">
+                    You are one of those people who make life
+                    a little more beautiful just by being in it.
+
+                    Never forget how special you are.
+                    I'm always cheering for you. 💚
+                </p>
+
+                <div class="signature">
+                    Always here for you ♥
+                </div>
+
+            </div>
+
+
+        </section>
+
+        <!-- PHOTO LIGHTBOX -->
+        <!-- PHOTO LIGHTBOX -->
+        <div class="lightbox" id="lightbox">
+
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+
+            <button class="lightbox-arrow previous" id="previousPhoto" aria-label="Previous photo">❮</button>
+
+            <div class="lightbox-content">
+                <img src="" alt="" id="lightboxImage">
+                <p id="lightboxCaption"></p>
+                <span id="lightboxCounter"></span>
+            </div>
+
+            <button class="lightbox-arrow next" id="nextPhoto" aria-label="Next photo">❯</button>
+
+            <p class="lightbox-hint">Use arrow keys to browse • ESC to close</p>
+        </div>
+
+        <!-- FUTURE MESSAGE TIME CAPSULE -->
+
+        <section class="future-section">
+
+            <p class="eyebrow">A LITTLE SOMETHING FROM THE FUTURE</p>
+
+            <h2>A Message From<br>Five Years Ahead...</h2>
+
+            <p class="future-description">
+                Some messages are meant to be opened in the future.
+            </p>
+
+            <button class="time-capsule" id="timeCapsule">
+
+                <div class="capsule-glow"></div>
+
+                <div class="capsule-icon">✉</div>
+
+                <span>OPEN YOUR FUTURE MESSAGE</span>
+
+                <div class="capsule-seal">♥</div>
+
+            </button>
+
+            <p class="capsule-hint" id="capsuleHint">
+                A little surprise is waiting inside ✨
+            </p>
+
+            <div class="future-letter" id="futureLetter">
+
+                <p class="eyebrow">FROM THE FUTURE · 2031</p>
+
+                <h3>Dear Future Charmi,</h3>
+
+                <p id="futureLetterText">
+                    I hope life has been beautiful to you.
+                    I hope you've achieved things you once only dreamed about,
+                    visited places you've always wanted to see,
+                    and collected countless beautiful memories.
+
+                    Whatever life looks like five years from now,
+                    never stop being yourself.
+
+                    Your story is still being written,
+                    and the best chapters might be yet to come.
+
+                    Keep smiling and keep shining. 💚
+                </p>
+
+                <div class="future-signature">
+                    With love, from 2026 ♥
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SEND YOUR BROTHER LOVE -->
+
+        <section class="brother-love-section">
+
+            <p class="eyebrow">ONE LAST THING 💚</p>
+
+            <h2>Don't Forget Your Brother!</h2>
+
+            <p class="brother-love-description">
+                Send him a little love. He deserves it too! ❤️
+            </p>
+
+            <button class="main-button" id="brotherLoveButton">
+                💌 Send Your Brother Love
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        Made with love, just for
+        <span id="footerName">Charmi</span> ✦
+    </footer>
+
+    <audio id="birthdayMusic" preload="auto">
+        <source src="assests/audio/the_mountain-happy-birthday-576570.mp3" type="audio/mpeg">
+    </audio>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
